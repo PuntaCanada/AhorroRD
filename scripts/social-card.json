@@ -1,0 +1,14 @@
+{
+  "slug": "ahorrord",
+  "name": "AhorroRD",
+  "headline": "Ahorra más.\nCompra mejor.",
+  "subtitle": "Ofertas · Ahorro · República Dominicana",
+  "bg": "#234b40",
+  "accent": "#b6e8c6",
+  "mark": "AR",
+  "public": "public",
+  "image": "social-card.png",
+  "pages": [
+    "index.html"
+  ]
+}
